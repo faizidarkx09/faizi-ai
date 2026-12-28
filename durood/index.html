@@ -163,8 +163,8 @@ count integer not null check (count between 1 and 100000), created_at timestampt
 alter table public.durood_contributions enable row level security;
 create policy "anon read" on public.durood_contributions for select to anon using (true);
 create policy "anon insert" on public.durood_contributions for insert to anon with check (true); */
-const SUPABASE_URL = "SUPABASE_URL_PLACEHOLDER";
-const SUPABASE_ANON_KEY = "SUPABASE_ANON_KEY_PLACEHOLDER";
+const SUPABASE_URL = "https://jliwxywzjbytwwmpvbku.supabase.co";
+const SUPABASE_ANON_KEY = "sb_publishable_wQQGbmIEfYJJy_rYCkMwKQ_Klvy4RAc";
 const BASE_COUNT = 0;
 const SITE_URL = "";
 const GOAL = 5000000000;
