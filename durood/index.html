@@ -467,7 +467,7 @@ function loadAd(box,key,w,h){
   var f=document.createElement("iframe");
   f.width=w; f.height=h; f.frameBorder="0"; f.scrolling="no";
   f.style.cssText="border:0;display:block;margin:0 auto;max-width:100%";
-  f.srcdoc="<scr"+"ipt>atOptions={'key':'"+key+"','format':'iframe','height':"+h+",'width':"+w+",'params':{}};<\/scr"+"ipt><scr"+"ipt src='https://tornatoca.com/"+key+"/invoke.js'><\/scr"+"ipt>";
+  f.src=(w>=728?"ad728.html":"ad320.html");
   box.appendChild(f);
 }
 function setup(){
