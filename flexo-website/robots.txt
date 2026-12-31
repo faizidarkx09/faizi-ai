@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /download/latest/
+
+Sitemap: https://flexo-downloader.vercel.app/sitemap.xml
